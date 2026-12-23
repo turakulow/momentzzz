@@ -23,7 +23,7 @@ views.home = () => {
   ${mood ? `<p>${mood[2]}</p>` : ''}
   ${box('#D6ECFF', `<b>Вода сегодня: ${S.water?.[t] || 0} стак.</b>${grid(btn('water', '− 1', 'alt', -1) + btn('water', '+ 1', '', 1))}`)}
   ${box('#FFE9C2', `<b>Совет дня</b><br>${TIPS[t % TIPS.length]}`)}
-  ${grid(tile('food', 'Питание', '#FF8A75') + tile('move', 'Активность', '#7FD1A8') + tile('health', 'Обследования', '#FFC857') + tile('support', 'Поддержка', '#C7AEF0'))}
+  ${grid(tile('food', 'Питание', '#FF8A75') + tile('move', 'Активность', '#7FD1A8') + tile('exams', 'Обследования', '#FFC857') + tile('support', 'Поддержка', '#C7AEF0'))}
   ${btn('tab', 'Когда срочно к врачу', 'alt', 'urgent')}`;
 };
 
