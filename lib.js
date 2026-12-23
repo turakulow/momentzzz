@@ -36,3 +36,5 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   else if(act==='size')big=!big;
   else return;
   render();await save()});
+const oldProfile=views.profile;
+views.profile=()=>oldProfile()+'<p class="muted">Версия 7</p>';
