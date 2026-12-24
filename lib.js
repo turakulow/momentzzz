@@ -37,4 +37,4 @@ document.addEventListener('click',async e=>{const b=e.target.closest('[data-act]
   else return;
   render();await save()});
 const oldProfile=views.profile;
-views.profile=()=>oldProfile()+'<p class="muted">Версия 8</p>';
+views.profile=()=>oldProfile()+'<p class="muted">Версия 11</p>';
