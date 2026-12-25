@@ -111,8 +111,8 @@ function render() {
   if (!S.profile) {
     nav.hidden = true;
     const installed = navigator.standalone || matchMedia('(display-mode: standalone)').matches;
-    app.innerHTML = `<h1>Добро пожаловать в MOMENT</h1><p>Приложение помогает следить за сроком. Оно не заменяет врача.</p>
-    ${installed ? '' : card('Сначала установите', 'В Safari нажмите «Поделиться», затем «На экран Домой» и «Добавить». Потом откройте MOMENT по значку и заполните анкету там.', 'green')}${form()}
+    app.innerHTML = `<h1>Добро пожаловать в ZO</h1><p>Приложение помогает следить за сроком. Оно не заменяет врача.</p>
+    ${installed ? '' : card('Сначала установите', 'В Safari нажмите «Поделиться», затем «На экран Домой» и «Добавить». Потом откройте ZO по значку и заполните анкету там.', 'green')}${form()}
     <label>Уже есть копия? Восстановить<input type="file" id="imp" accept=".json,application/json"></label>`;
     return;
   }
